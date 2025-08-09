@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Classes in Javascript</title>
+    </head>
+    <body>
+    <button onclick="submission()" style="background-color: blue; " >Submit </button>
+    <button onclick="cancelation()" style="background-color: red; ">Cancel</button>
+    <script>
+class railway{
+    submit(name,ticket){
+        alert("Name: " + name + "has submitted and the ticket number is" + ticket);
+    }
+         cancel(name, ticket){
+            alert("Name: " + name + "has cancelled and the ticket number is" + ticket);
+        }
+    }
+    var ikram = new railway();
+    function submission(){
+ikram.submit ("Ikram", "666"); 
+
+    }
+      var ikram = new railway();
+        function cancelation() {
+            ikram.cancel("Jamil", "911");
+        }
+
+    </script>
+    </body>
+</html>
